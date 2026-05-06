@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plant Prediction</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        /* Full-screen plant background */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', sans-serif;
+            background-image: url("{{ url_for('static', filename='planti.webp') }}");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: #fff;
+        }
+
+        /* Container with animation */
+        .container {
+            max-width: 650px;
+            background: rgba(0, 0, 0, 0.65);
+            padding: 30px;
+            border-radius: 16px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+            animation: fadeInUp 1.2s ease-in-out;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 25px;
+            font-weight: 700;
+            color: #a8e6cf;
+            letter-spacing: 1px;
+        }
+
+        label {
+            font-weight: 500;
+            color: #dcedc1;
+        }
+
+        .form-control {
+            border-radius: 8px;
+            border: none;
+            padding: 10px 14px;
+        }
+
+        .btn {
+            border-radius: 30px;
+            padding: 10px 20px;
+            font-weight: bold;
+        }
+
+        .btn-info {
+            background-color: #81c784;
+            border: none;
+        }
+
+        .btn-success {
+            background-color: #388e3c;
+            border: none;
+        }
+
+        .btn:hover {
+            transform: scale(1.05);
+            transition: transform 0.2s ease;
+        }
+
+        @keyframes fadeInUp {
+            0% { opacity: 0; transform: translateY(40px); }
+            100% { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+    <div class="d-flex justify-content-center align-items-center min-vh-100">
+        <div class="container">
+            <h2>🌱 Plant Type Prediction</h2>
+            <form action="/predict" method="POST">
+                <div class="form-group">
+                    <label for="N">N (Nitrogen):</label>
+                    <input type="text" class="form-control" id="N" name="N" required>
+                </div>
+                <div class="form-group">
+                    <label for="P">P (Phosphorus):</label>
+                    <input type="text" class="form-control" id="P" name="P" required>
+                </div>
+                <div class="form-group">
+                    <label for="K">K (Potassium):</label>
+                    <input type="text" class="form-control" id="K" name="K" required>
+                </div>
+                <div class="form-group">
+                    <label for="humidity">Humidity:</label>
+                    <input type="text" class="form-control" id="humidity" name="humidity" required>
+                </div>
+                <div class="form-group">
+                    <label for="temperature">Temperature:</label>
+                    <input type="text" class="form-control" id="temperature" name="temperature" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="soil_type">Soil Type:</label>
+                    <input type="text" class="form-control" id="soil_type" name="soil_type" required>
+                </div>
+                <div class="form-group">
+                    <label for="pH">pH Level:</label>
+                    <input type="text" class="form-control" id="pH" name="pH" required>
+                </div>
+
+                <div class="text-center">
+                    <button type="button" class="btn btn-info btn-space" onclick="retrieveData()">📡 Retrieve from Ubidots</button>
+                    <button type="submit" class="btn btn-success">🤖 Predict</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        function retrieveData() {
+            fetch('/retrieve-data')
+                .then(response => response.json())
+                .then(data => {
+                    document.getElementById('N').value = data.N || '';
+                    document.getElementById('P').value = data.P || '';
+                    document.getElementById('K').value = data.K || '';
+                    document.getElementById('humidity').value = data.humidity || '';
+                    document.getElementById('temperature').value = data.temperature || '';
+                    document.getElementById('soil_type').value = data.soil_type || '';
+                    document.getElementById('pH').value = data.pH || '';
+                    document.getElementById('state').value = data.state || '';
+                })
+                .catch(error => console.error('Error retrieving data:', error));
+        }
+    </script>
+</body>
+</html>

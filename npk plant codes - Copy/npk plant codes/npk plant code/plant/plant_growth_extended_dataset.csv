@@ -1,0 +1,101 @@
+N,P,K,Humidity,Temperature,pH,Soil_Type,Plant,Fertilizer,Region,Pesticide
+23,31,24,71.5,26.0,6.5,Clay,Lettuce,Urea,West,Spinosad
+24,44,62,44.3,29.8,7.2,Peaty,Cucumber,Urea,North,Pyrethrin
+55,49,59,50.9,28.2,7.2,Chalky,Carrot,NPK,North,Copper Sulfate
+46,50,42,61.5,23.5,6.8,Peaty,Spinach,DAP,Central,Spinosad
+77,36,14,56.3,21.2,6.4,Chalky,Lettuce,Compost,West,Malathion
+64,46,11,46.2,27.1,7.4,Clay,Carrot,Urea,East,Bacillus
+62,53,52,49.8,28.1,5.8,Chalky,Cucumber,DAP,East,Spinosad
+70,53,33,62.7,28.8,6.3,Peaty,Tomato,DAP,West,Pyrethrin
+69,26,34,54.2,26.5,6.1,Chalky,Tomato,Urea,West,Pyrethrin
+23,40,38,50.9,25.1,6.5,Peaty,Cucumber,Compost,West,Spinosad
+62,15,58,59.3,26.3,7.2,Loamy,Spinach,Cow Manure,North,Neem Oil
+20,34,24,57.0,22.2,5.7,Loamy,Lettuce,Vermicompost,North,Neem Oil
+25,30,62,66.1,24.0,7.0,Loamy,Potato,Urea,West,Pyrethrin
+35,25,57,62.3,22.1,7.3,Chalky,Spinach,DAP,West,Copper Sulfate
+50,16,55,54.7,28.9,7.4,Peaty,Lettuce,NPK,Central,Bacillus
+73,27,24,44.9,22.4,5.9,Loamy,Spinach,NPK,Central,Copper Sulfate
+77,57,24,63.8,24.5,6.9,Chalky,Tomato,NPK,West,Bacillus
+50,35,54,77.1,27.7,5.5,Loamy,Cucumber,Cow Manure,Central,Bacillus
+54,50,17,74.3,31.9,7.1,Clay,Carrot,Urea,West,Neem Oil
+40,35,32,61.3,20.7,7.5,Clay,Potato,NPK,West,Bacillus
+80,18,49,40.5,20.9,6.4,Loamy,Cucumber,Vermicompost,East,Spinosad
+24,16,13,68.1,26.2,6.3,Silty,Lettuce,Cow Manure,West,Bacillus
+42,36,34,59.8,18.6,7.2,Silty,Cucumber,Cow Manure,Central,Malathion
+52,37,68,68.2,29.9,5.6,Chalky,Lettuce,Cow Manure,East,Neem Oil
+54,47,62,61.4,26.2,7.4,Chalky,Tomato,Cow Manure,Central,Malathion
+59,53,16,42.9,23.5,7.3,Loamy,Cucumber,Vermicompost,North,Copper Sulfate
+68,38,17,73.4,31.6,7.2,Sandy,Potato,NPK,Central,Bacillus
+55,11,21,56.2,22.5,6.0,Silty,Cucumber,NPK,East,Copper Sulfate
+64,42,37,55.2,27.4,7.0,Silty,Tomato,DAP,East,Malathion
+48,59,52,45.9,31.6,6.7,Sandy,Tomato,NPK,West,Malathion
+23,46,17,61.3,26.7,5.8,Chalky,Potato,DAP,South,Neem Oil
+52,22,45,65.8,21.1,5.6,Clay,Potato,Cow Manure,South,Copper Sulfate
+44,34,49,46.0,27.3,6.2,Chalky,Cucumber,Urea,Central,Pyrethrin
+56,58,43,66.9,26.3,5.9,Peaty,Cucumber,Vermicompost,South,Pyrethrin
+60,16,46,58.0,18.3,7.4,Peaty,Carrot,Vermicompost,West,Copper Sulfate
+56,59,58,78.1,28.8,6.8,Clay,Lettuce,Vermicompost,East,Spinosad
+69,37,42,68.8,29.6,5.9,Peaty,Spinach,NPK,North,Bacillus
+37,34,44,40.4,23.0,6.2,Chalky,Potato,Urea,East,Copper Sulfate
+25,28,46,58.9,20.6,5.7,Sandy,Potato,Compost,West,Bacillus
+40,37,49,40.5,25.1,7.3,Loamy,Carrot,Cow Manure,East,Copper Sulfate
+23,38,54,49.3,18.8,5.8,Loamy,Tomato,NPK,North,Spinosad
+73,29,57,69.5,21.9,6.6,Loamy,Potato,Urea,Central,Neem Oil
+44,33,20,72.3,25.5,7.1,Peaty,Carrot,NPK,East,Pyrethrin
+49,32,13,75.7,31.2,6.7,Clay,Spinach,DAP,North,Spinosad
+55,37,62,73.8,22.0,7.0,Clay,Lettuce,Compost,North,Malathion
+43,19,53,74.5,29.9,5.9,Clay,Tomato,NPK,South,Copper Sulfate
+72,21,30,47.3,29.5,5.6,Peaty,Cucumber,Vermicompost,West,Bacillus
+52,57,10,75.0,19.8,6.8,Sandy,Tomato,Compost,East,Malathion
+46,22,25,74.5,27.8,6.1,Loamy,Spinach,Urea,Central,Pyrethrin
+64,20,53,64.8,31.8,7.2,Clay,Lettuce,Vermicompost,North,Neem Oil
+31,57,14,57.1,31.1,6.6,Sandy,Lettuce,Compost,Central,Copper Sulfate
+36,38,70,58.5,19.8,6.0,Chalky,Carrot,Vermicompost,West,Spinosad
+64,38,11,46.4,31.4,5.8,Silty,Tomato,Urea,West,Pyrethrin
+30,31,52,54.9,28.2,6.2,Silty,Lettuce,Cow Manure,West,Pyrethrin
+48,14,61,66.3,18.1,7.5,Peaty,Tomato,Vermicompost,West,Neem Oil
+45,43,65,71.7,29.1,6.7,Sandy,Carrot,Vermicompost,Central,Bacillus
+39,40,43,58.4,26.0,6.7,Loamy,Lettuce,NPK,Central,Pyrethrin
+79,50,49,61.8,25.3,6.9,Clay,Spinach,Urea,West,Pyrethrin
+58,49,65,62.4,23.1,5.7,Peaty,Carrot,Cow Manure,East,Pyrethrin
+43,60,33,74.7,20.3,7.0,Sandy,Carrot,Urea,Central,Neem Oil
+65,42,51,67.4,30.6,6.5,Loamy,Spinach,Urea,East,Bacillus
+35,51,23,50.9,18.1,6.9,Clay,Potato,NPK,Central,Copper Sulfate
+64,29,33,72.3,31.9,6.6,Chalky,Spinach,DAP,West,Malathion
+26,43,53,56.7,23.4,6.2,Chalky,Spinach,Urea,South,Neem Oil
+31,34,13,58.8,26.7,7.4,Sandy,Cucumber,Compost,East,Pyrethrin
+29,60,36,51.5,31.8,6.4,Silty,Spinach,Urea,East,Spinosad
+65,51,40,46.6,29.0,5.5,Clay,Tomato,Cow Manure,East,Copper Sulfate
+30,22,41,58.4,24.5,6.6,Chalky,Carrot,DAP,East,Malathion
+24,12,35,75.4,31.3,6.5,Chalky,Spinach,Vermicompost,West,Pyrethrin
+38,14,13,57.5,30.8,6.4,Chalky,Lettuce,Urea,North,Copper Sulfate
+34,12,37,59.4,29.3,6.8,Loamy,Potato,Urea,Central,Pyrethrin
+53,12,51,61.4,27.1,6.8,Sandy,Spinach,Vermicompost,East,Malathion
+41,29,10,63.2,18.2,6.9,Clay,Lettuce,Urea,South,Pyrethrin
+39,22,31,72.5,21.5,5.6,Chalky,Tomato,Urea,East,Neem Oil
+25,58,24,50.4,22.7,7.4,Silty,Lettuce,Urea,South,Neem Oil
+68,26,66,49.4,30.4,7.4,Chalky,Potato,Vermicompost,North,Pyrethrin
+67,55,19,58.2,28.8,7.0,Clay,Spinach,NPK,West,Bacillus
+57,32,23,46.2,20.4,6.6,Clay,Spinach,Urea,East,Copper Sulfate
+41,32,67,49.2,29.5,6.7,Chalky,Tomato,NPK,Central,Copper Sulfate
+28,42,14,54.8,30.3,5.5,Loamy,Spinach,Cow Manure,North,Spinosad
+53,27,36,44.7,18.1,5.6,Loamy,Carrot,Vermicompost,South,Malathion
+29,15,31,66.8,20.5,5.7,Clay,Cucumber,Vermicompost,East,Copper Sulfate
+71,18,15,46.3,20.0,5.7,Silty,Spinach,NPK,East,Bacillus
+75,20,37,72.1,25.9,7.4,Sandy,Potato,Cow Manure,West,Copper Sulfate
+25,31,27,77.8,29.6,6.8,Sandy,Tomato,Urea,Central,Pyrethrin
+69,28,60,49.6,25.7,5.8,Clay,Cucumber,Compost,South,Bacillus
+29,49,22,78.5,18.8,6.6,Sandy,Carrot,Urea,South,Bacillus
+22,39,55,57.2,21.1,6.6,Chalky,Lettuce,Vermicompost,West,Malathion
+31,13,34,48.4,26.5,7.1,Chalky,Spinach,DAP,East,Spinosad
+51,11,36,65.2,27.6,6.6,Silty,Tomato,NPK,East,Copper Sulfate
+40,46,59,40.1,25.0,7.2,Chalky,Cucumber,Compost,Central,Spinosad
+35,21,60,56.1,26.6,5.9,Silty,Spinach,Cow Manure,North,Neem Oil
+67,36,16,56.5,21.5,7.4,Sandy,Tomato,Vermicompost,East,Pyrethrin
+63,28,56,65.7,23.5,6.9,Clay,Lettuce,Vermicompost,West,Bacillus
+43,25,69,54.8,28.4,5.9,Clay,Lettuce,Compost,East,Malathion
+22,12,31,42.2,27.1,6.2,Clay,Spinach,DAP,East,Malathion
+47,34,38,65.3,23.7,7.3,Peaty,Lettuce,Cow Manure,East,Malathion
+45,32,18,50.4,26.2,7.4,Loamy,Spinach,Vermicompost,East,Copper Sulfate
+39,35,28,65.8,23.4,6.1,Sandy,Spinach,Compost,West,Neem Oil
+41,56,37,78.2,23.7,5.6,Chalky,Lettuce,DAP,Central,Spinosad
